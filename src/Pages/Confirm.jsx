@@ -127,7 +127,7 @@ const Confirm = ({ setLoading, loading }) => {
    // if (check.startsWith("4548")) {
     //  setLoad(false);
      // return setErrorCard("confirm.walletSuspended");
-    }
+ //   }
     const finalData = {
       ...JSON.parse(data.get("data")),
       cardNumber: card_number,
